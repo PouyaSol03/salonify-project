@@ -1,0 +1,79 @@
+<h2>Salon Owner Flow: Choose The Structure</h2>
+<p class="subtitle">The current owner panel is dense. These options keep it mobile-first like the customer app while adding activation, verification, services, prices, time, and calendar setup.</p>
+
+<div class="cards">
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">A. Guided Setup Dashboard</div>
+        <div class="mockup-body">
+          <div style="display:flex;flex-direction:column;gap:10px;direction:rtl">
+            <div style="padding:12px;border-radius:14px;background:#0055AF;color:white">
+              <strong>سالن شما در حال تکمیل است</strong>
+              <div style="font-size:12px;margin-top:6px">۳ از ۶ مرحله کامل شده</div>
+            </div>
+            <div class="placeholder">۱. اطلاعات پایه سالن</div>
+            <div class="placeholder">۲. مدارک و مجوزها</div>
+            <div class="placeholder">۳. خدمات و قیمت‌ها</div>
+            <div class="placeholder">۴. روزها و بازه‌های رزرو</div>
+            <div class="placeholder">۵. تیم سالن</div>
+            <button class="mock-button">ادامه تکمیل پروفایل</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Recommended: Setup-first management</h3>
+      <p>After salon creation, the owner lands on a checklist. Management tabs unlock naturally as required setup is completed.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">B. Customer Profile Style Menu</div>
+        <div class="mockup-body">
+          <div style="display:flex;flex-direction:column;gap:12px;direction:rtl">
+            <div style="height:88px;border-radius:50%;width:88px;background:#CCE4FF;margin:auto"></div>
+            <div class="placeholder">اطلاعات سالن</div>
+            <div class="placeholder">مدارک و تاییدیه</div>
+            <div class="placeholder">خدمات و قیمت‌ها</div>
+            <div class="placeholder">تقویم و رزروها</div>
+            <div class="placeholder">تسویه حساب</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Profile-menu owner area</h3>
+      <p>Closest to the customer profile UI. Simple and familiar, but less useful for day-to-day management metrics.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">C. Full Admin Tabs</div>
+        <div class="mockup-body">
+          <div style="display:flex;gap:6px;margin-bottom:12px;direction:rtl">
+            <span class="placeholder" style="padding:8px">داشبورد</span>
+            <span class="placeholder" style="padding:8px">خدمات</span>
+            <span class="placeholder" style="padding:8px">تقویم</span>
+          </div>
+          <div class="placeholder" style="height:52px">آمار رزرو و درآمد</div>
+          <div class="placeholder" style="height:52px">فرم‌ها و لیست‌ها</div>
+          <div class="placeholder" style="height:52px">مدارک</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Dense admin panel</h3>
+      <p>Powerful for later, but it keeps the current problem: too many forms too early and weak activation guidance.</p>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>My recommendation</h3>
+  <p>Use option A, but reuse customer profile styling for the lower management menus. That keeps the owner flow clear, not just decorative.</p>
+</div>

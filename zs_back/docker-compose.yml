@@ -1,0 +1,11 @@
+services:
+  web:
+    build:
+      context: .
+    network_mode: host
+    command: uvicorn backend.asgi:application --host 0.0.0.0 --port 8369
+    volumes:
+      - .:/app
+      - ./logs:/logs
+      - ./media:/media
+    restart: unless-stopped

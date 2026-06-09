@@ -1,0 +1,91 @@
+<h2>Owner Dashboard Bottom Navigation</h2>
+<p class="subtitle">After setup, the owner should not feel like they are still in a wizard. Pick the permanent owner tabs.</p>
+
+<div class="cards">
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">A. Operational Tabs</div>
+        <div class="mockup-body">
+          <div style="direction:rtl;display:flex;flex-direction:column;gap:10px">
+            <div style="padding:12px;border-radius:16px;background:#0055AF;color:white">
+              <strong>داشبورد مدیریت</strong>
+              <div style="font-size:12px;margin-top:6px">امروز: رزروها، درآمد، وضعیت تایید</div>
+            </div>
+            <div class="placeholder">کارت‌های آمار و هشدارها</div>
+            <div class="placeholder">اقدام بعدی: تکمیل مدارک یا مدیریت رزرو</div>
+            <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:8px">
+              <span class="placeholder" style="padding:8px;text-align:center">خانه</span>
+              <span class="placeholder" style="padding:8px;text-align:center">رزرو</span>
+              <span class="placeholder" style="padding:8px;text-align:center">خدمات</span>
+              <span class="placeholder" style="padding:8px;text-align:center">مالی</span>
+              <span class="placeholder" style="padding:8px;text-align:center">پروفایل</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Recommended: Home, Bookings, Services, Payments, Profile</h3>
+      <p>Best for daily salon management. Calendar/time setup can live inside Bookings; documents and verification live inside Profile.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">B. Setup Emphasis</div>
+        <div class="mockup-body">
+          <div style="direction:rtl;display:flex;flex-direction:column;gap:10px">
+            <div style="padding:12px;border-radius:16px;background:#0055AF;color:white">
+              <strong>راه‌اندازی سالن</strong>
+              <div style="font-size:12px;margin-top:6px">همیشه یک تب مستقل برای تکمیل مراحل</div>
+            </div>
+            <div class="placeholder">چک‌لیست تکمیل</div>
+            <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:8px">
+              <span class="placeholder" style="padding:8px;text-align:center">خانه</span>
+              <span class="placeholder" style="padding:8px;text-align:center">راه‌اندازی</span>
+              <span class="placeholder" style="padding:8px;text-align:center">خدمات</span>
+              <span class="placeholder" style="padding:8px;text-align:center">رزرو</span>
+              <span class="placeholder" style="padding:8px;text-align:center">پروفایل</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Setup as permanent tab</h3>
+      <p>Very clear for onboarding, but wastes a prime bottom-nav tab after the salon is active.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">C. Profile-Centered</div>
+        <div class="mockup-body">
+          <div style="direction:rtl;display:flex;flex-direction:column;gap:10px">
+            <div style="height:80px;width:80px;border-radius:50%;background:#CCE4FF;margin:auto"></div>
+            <div class="placeholder">اطلاعات سالن</div>
+            <div class="placeholder">مدارک، پرداخت، تیم، خدمات</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px">
+              <span class="placeholder" style="padding:8px;text-align:center">خانه</span>
+              <span class="placeholder" style="padding:8px;text-align:center">رزرو</span>
+              <span class="placeholder" style="padding:8px;text-align:center">تقویم</span>
+              <span class="placeholder" style="padding:8px;text-align:center">پروفایل</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Everything inside profile</h3>
+      <p>Looks closest to customer profile, but important owner actions become too buried.</p>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>Suggested detail</h3>
+  <p>Use A. During setup, Home shows the checklist. After activation, Home becomes analytics. Profile keeps salon info, documents, verification status, team, and settings in customer-style menu rows.</p>
+</div>
